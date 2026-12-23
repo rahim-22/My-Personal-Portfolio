@@ -1,16 +1,18 @@
 🌐 My Personal Portfolio
 
-Welcome to my personal portfolio!
-
-Hi, I'm Rahim, a BCA Full Stack student at Rungta International Skills University, Chhattisgarh.
-
-This portfolio is created to introduce myself, share my education details, and showcase the skills I am learning in web development.
+<h2 align="center">Hi, I'm Rahim 👋</h2><p align="center">
+  A BCA Full Stack Student | Beginner Web Developer
+</p><p align="center">
+  Welcome to my personal portfolio! This project represents my learning journey in web development.
+</p>---
 
 👨‍💻 About Me
 
-I am a beginner web developer interested in learning new technologies and creating simple, useful websites.
+Hi! I'm Rahim, a BCA Full Stack student at Rungta International Skills University, Chhattisgarh.
 
-🛠️ Technologies Used
+I am interested in web development, programming, and learning new technologies. I enjoy creating simple and useful projects while improving my coding skills.
+
+🛠️ Technologies & Skills
 
 - HTML5
 - CSS3
@@ -19,12 +21,12 @@ I am a beginner web developer interested in learning new technologies and creati
 
 ✨ Portfolio Features
 
-- Home
-- About Me
-- Education
-- Skills
-- Personal Profile Photo
-- Simple and clean design
+- 🏠 Home Section
+- 👤 About Me
+- 🎓 Education Details
+- 💻 Skills Section
+- 📸 Personal Profile Photo
+- 🎨 Simple and Clean Design
 
 📁 Project Structure
 
@@ -39,19 +41,21 @@ My-Personal-Portfolio/
 🚀 How to Run
 
 1. Clone or download this repository.
-2. Open the folder in VS Code.
+2. Open the project folder in VS Code.
 3. Open "RA.html" in your browser.
 
 🎯 My Goal
 
-I want to improve my coding skills, learn new technologies, and build more projects through practice.
+My goal is to become a skilled developer by learning new technologies, practicing programming, and building real-world projects.
 
-🔗 GitHub
+🔗 Connect With Me
 
-"Visit My GitHub Profile" (https://github.com/rahim-22)
+- GitHub: "rahim-22" (https://github.com/rahim-22)
 
 ---
 
-⭐ Thanks for visiting my portfolio!
-
-Built with HTML, CSS & JavaScript.
+<p align="center">
+  ⭐ Thanks for visiting my portfolio!
+</p><p align="center">
+  Made with ❤️ using HTML, CSS & JavaScript.
+</p>
